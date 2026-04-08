@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="lo">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Laos Mini Shop</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <!-- 🔥 TOP BAR -->
+  <div class="top-bar">
+    <p id="userName"></p>
+    <button onclick="logout()" class="logout-btn">🚪 Logout</button>
+  </div>
+
+  <h1>🇨🇳 ຮັບສັ່ງຊື້ຈາກຈີນ</h1>
+  <p class="subtitle">TAOBAO / PINDUODUO / JD / DEWU</p>
+
+  <div class="form-box">
+    <input type="text" id="link" placeholder="🔗 ວາງລິ້ງ...">
+    <input type="text" id="name" placeholder="👤 ຊື່">
+    <input type="text" id="phone" placeholder="📞 ເບີໂທ">
+    <button onclick="sendOrder()">📩 ສັ່ງຊື້</button>
+  </div>
+
+</div>
+
+<script type="module" src="app.js"></script>
+
+</body>
+</html>
